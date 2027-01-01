@@ -2,7 +2,7 @@
 
 PgDesk is a desktop database client for writing SQL, browsing schemas and editing data. It brings the DBeaver Community workflow to a Rust application with native PostgreSQL support and a JDBC bridge for other databases.
 
-**[Download for Windows x64](https://github.com/labanovichttps/pgdesk-releases/releases/download/v0.1.0-preview.2/PgDesk-x64-setup.exe)** · **[Download for Apple Silicon](https://github.com/labanovichttps/pgdesk-releases/releases/download/v0.1.0-preview.2/PgDesk-Apple-Silicon.dmg)** · [Preview 2 release notes and checksums](https://github.com/labanovichttps/pgdesk-releases/releases/tag/v0.1.0-preview.2)
+**[Download for Windows x64](https://github.com/labanovichttps/pgdesk-releases/releases/download/v0.1.0-preview.3/PgDesk-x64-setup.exe)** · **[Download for Apple Silicon](https://github.com/labanovichttps/pgdesk-releases/releases/download/v0.1.0-preview.3/PgDesk-Apple-Silicon.dmg)** · [Preview 3 release notes and checksums](https://github.com/labanovichttps/pgdesk-releases/releases/tag/v0.1.0-preview.3)
 
 ![PgDesk showing Database Navigator, a SQL join and ten rows of order data](images/pgdesk.png)
 
@@ -15,9 +15,15 @@ PgDesk is a desktop database client for writing SQL, browsing schemas and editin
 | Windows x64 | `PgDesk-x64-setup.exe` | Run the installer. Microsoft Edge WebView2 is required. |
 | macOS on Apple Silicon | `PgDesk-Apple-Silicon.dmg` | Open the disk image and drag **PgDesk Community Core** into Applications. |
 
-**Preview 2** is intended for evaluation with test databases. Save your work and quit PgDesk before replacing an older build. The Windows installer is unsigned. The Mac app is ad hoc signed without Apple notarization. Your operating system may block installation.
+**Preview 3** is intended for evaluation with test databases. Save your work and quit PgDesk before replacing an older build. The Windows installer is unsigned. The Mac app is ad hoc signed without Apple notarization. Your operating system may block installation.
 
 **PostgreSQL** works without Java through the native driver. For **JDBC** connections, including SQLite, MySQL, MariaDB and SQL Server, install **Java 21 or later**. The first connection may need internet access to download driver libraries.
+
+## New in Preview 3
+
+- Edit supported SELECT results directly in the grid. Review changes before committing them.
+- Export several queries to a single CSV, SQL, TXT or XLSX file. Check file names and encodings before running interactive SQL exports.
+- Review imported DBeaver transfer tasks, run CSV batches and inspect output paths in task history.
 
 ## Run your first query
 
